@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 设置标题 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="通用设置"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <!-- 夜间模式设置 -->
+        <Switch
+            android:id="@+id/switch_night_mode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="夜间模式"
+            android:textSize="18sp"
+            android:minWidth="100dp" />
+
+        <!-- 字体大小设置 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="字体大小"
+            android:textSize="18sp"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <SeekBar
+            android:id="@+id/seekbar_font_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="30"
+            android:progress="15" />
+
+        <!-- 语言选择设置 -->
+        <Spinner
+            android:id="@+id/spinner_language"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp" />
+
+        <!-- 帮助与反馈设置 -->
+        <Button
+            android:id="@+id/button_help_feedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="帮助与反馈"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        <!-- 关于应用设置 -->
+        <Button
+            android:id="@+id/button_about_app"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="关于应用"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+    </LinearLayout>
+</ScrollView>

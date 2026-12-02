@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guest_welcome_title">英语学习</string>
+    <string name="guest_welcome_features">词汇 · 阅读 · 听力 · 写作</string>
+    <string name="guest_open_learning_app">以访客身份开始</string>
+    <string name="guest_profile_title">访客</string>
+    <string name="guest_profile_storage">生词本、阅读书签和写作练习保存在本机。</string>
+</resources>

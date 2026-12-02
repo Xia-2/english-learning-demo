@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="@drawable/background_gradient">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/img"
+        android:contentDescription="App Icon" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="选择单词分类"
+        android:textSize="24sp"
+        android:textColor="@color/primary_text"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btnCET4"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="四级单词"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_background"
+        android:layout_margin="16dp"
+        android:drawableStart="@drawable/img"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp" />
+
+    <Button
+        android:id="@+id/btnCET6"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="六级单词"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_background"
+        android:layout_margin="16dp"
+        android:drawableStart="@drawable/img"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp" />
+
+    <Button
+        android:id="@+id/btnPostgraduate"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="考研单词"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_background"
+        android:layout_margin="16dp"
+        android:drawableStart="@drawable/img"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp" />
+</LinearLayout>

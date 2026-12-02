@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 作文输入框 -->
+    <EditText
+        android:id="@+id/etEssay"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:hint="请输入作文"
+        android:inputType="textMultiLine|textCapSentences"
+        android:gravity="top|start"
+        android:padding="16dp"
+        android:scrollbars="vertical"/>
+
+    <!-- 提交按钮 -->
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="提交作文"
+        android:layout_marginTop="16dp"/>
+
+    <!-- 显示评估结果的TextView -->
+    <TextView
+        android:id="@+id/tvFeedback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="20sp"
+        android:paddingTop="16dp"
+        android:visibility="visible"/>
+
+    <!-- 显示之前提交的作文 -->
+    <ListView
+        android:id="@+id/lvEssays"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="03dp"
+        android:padding="10dp"/>
+
+</LinearLayout>
